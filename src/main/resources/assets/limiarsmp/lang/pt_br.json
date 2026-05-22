@@ -1,0 +1,25 @@
+{
+  "language": "Português Brasileiro",
+  "region": "Brasil",
+  "bidirectional": false,
+  "hempty": "limiarsmp.test",
+  "item.limiarsmp.divine_sword": "[Operações] Espada Divina",
+  "item.limiarsmp.divine_scythe": "[Suporte à Vida] Foice Divina",
+  "item.limiarsmp.divine_lance": "[Ciências Físicas] Lança Divina",
+  "item.limiarsmp.floral_sabre": "[Biologia] Sabre Floral",
+  "item.limiarsmp.sanguine_sword": "[Operações] Espada Sanguínea",
+  "item.limiarsmp.sanguine_scythe": "[Suporte à Vida] Foice Sanguínea",
+  "item.limiarsmp.sanguine_knife": "[Biologia] Faca Sanguínea",
+  "item.limiarsmp.sculk_sword": "[Engenharia] Espada de Sculk",
+  "item.limiarsmp.sculk_scythe": "[Suporte à Vida] Foice de Sculk",
+  "item.limiarsmp.divine_axe_rhitta": "[Lore] Machado Divino Rhitta",
+  "item.limiarsmp.mythic_blade": "[Lore] Lâmina Mítica",
+  "item.limiarsmp.corrupted_mythic_blade": "[Lore] Lâmina Mítica Corrompida",
+  "item.limiarsmp.abominable_blade": "[Lore] Lâmina Abominável",
+  "item.limiarsmp.abominable_scythe": "[Lore] Foice Abominável",
+  "item.limiarsmp.abominable_greatsaber": "[Lore] Grande Sabre Abominável",
+  "item.limiarsmp.pheonix_grace": "[Lore] Graça Fênix"
+}
+
+
+

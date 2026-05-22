@@ -1,0 +1,25 @@
+{
+  "language": "en_US",
+  "region": "United States",
+  "bidirectional": false,
+  "hempty": "limiarsmp.test",
+  "item.limiarsmp.divine_sword": "[Operations] Divine Sword",
+  "item.limiarsmp.divine_scythe": "[Life Support] Divine Scythe",
+  "item.limiarsmp.divine_lance": "[Physical Sciences] Divine Lance",
+  "item.limiarsmp.floral_sabre": "[Biology] Floral Sabre",
+  "item.limiarsmp.sanguine_sword": "[Operations] Sanguine Sword",
+  "item.limiarsmp.sanguine_scythe": "[Life Support] Sanguine Scythe",
+  "item.limiarsmp.sanguine_knife": "[Biology] Sanguine Knife",
+  "item.limiarsmp.sculk_sword": "[Engineering] Sculk Sword",
+  "item.limiarsmp.sculk_scythe": "[Life Support] Sculk Scythe",
+  "item.limiarsmp.divine_axe_rhitta": "[Lore] Divine Axe Rhitta",
+  "item.limiarsmp.mythic_blade": "[Lore] Mythic Blade",
+  "item.limiarsmp.corrupted_mythic_blade": "[Lore] Corrupted Mythic Blade",
+  "item.limiarsmp.abominable_blade": "[Lore] Abominable Blade",
+  "item.limiarsmp.abominable_scythe": "[Lore] Abominable Scythe",
+  "item.limiarsmp.abominable_greatsaber": "[Lore] Abominable Greatsaber",
+  "item.limiarsmp.pheonix_grace": "[Lore] Phoenix Grace"
+}
+
+
+
